@@ -4,4 +4,4 @@
 
 Served via jsDelivr: `https://cdn.jsdelivr.net/gh/starlite007/omnibooks-covers@main/<slug>.webp`
 
-Covers originate from [Project Gutenberg](https://www.gutenberg.org/) public-domain eBooks and are resized and cropped for OmniBooks. Catalog metadata lives in the OmniConverter repository under `public/data/omnibooks/`.
+Covers are resized and cropped to 300×450 for OmniBooks. Catalog metadata lives in the OmniConverter repository under `public/data/omnibooks/`.
